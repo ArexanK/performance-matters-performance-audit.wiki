@@ -47,10 +47,11 @@ Over het algemeen zijn de meest voorkomende oorzaken van een hoge CLS-Score medi
 
 ## Hoe kan je CLS verbeteren? 
 De beste manier is om de hoogte- en breedte van de afbeeldingen aan te geven en ze zo bij te snijden zodat ze al de juiste afmetingen hebben. Op deze manier hoeft de browser geen tijd te besteden aan het aanpassen en verwerken van afbeeldingen.
-De juiste afmetingen instellen van een afbeelding.
+De juiste afmetingen instellen van een afbeelding. Width en height gebruiken en Webp en Avif images. 
 
 ### Analyse Webflow:
 
+<img width="1274" alt="Screenshot 2023-04-25 at 16 37 57" src="https://user-images.githubusercontent.com/94745953/234312132-d1986b54-a331-46bc-878b-8c0164298ff8.png">
 
 
 
