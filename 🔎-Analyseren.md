@@ -35,6 +35,7 @@ Largest Contentful Paint (LCP) meet hoe lang het duurt voordat het grootste elem
 
 ### Analyse Webflow:
 
+<img width="1041" alt="Screenshot 2023-04-25 at 16 40 52" src="https://user-images.githubusercontent.com/94745953/234313279-e837a00e-bbae-4b4d-a668-70735998d435.png">
 
 
 # Cumulative Layout Shift (CLS)
@@ -65,6 +66,8 @@ CSS is standaard een blokkade voor het weergeven van de website. Dat wil zeggen 
 
 ### Analyse Webflow:
 
+<img width="1004" alt="Screenshot 2023-04-25 at 16 44 04" src="https://user-images.githubusercontent.com/94745953/234313973-874f8020-1710-4f88-abf9-15c398012a45.png">
+
 
 
 # Speed Index (SI)
@@ -86,6 +89,7 @@ Total Blocking Time (TBT) meet hoeveel tijd een webpagina blokkerend gedrag vert
 
 
 ### Analyse Webflow:
+<img width="1319" alt="Screenshot 2023-04-25 at 16 39 17" src="https://user-images.githubusercontent.com/94745953/234312610-d8931348-dff4-482a-8846-dd82abe2ca56.png">
 
 
 
