@@ -85,7 +85,10 @@ Speed Index (SI) is een maatstaf voor de algehele snelheid van een webpagina. He
 Wat is TBT? 
 Total Blocking Time (TBT) meet hoeveel tijd een webpagina blokkerend gedrag vertoont, wat betekent dat de pagina tijdelijk niet reageert op de interacties van de gebruiker. TBT is een belangrijke maatstaf voor de gebruikerservaring, omdat het de tijd meet waarin de pagina niet bruikbaar is. Een lage TBT-score betekent dat de pagina snel reageert op de interacties van de gebruiker, terwijl een hoge score aangeeft dat de pagina traag is en niet goed reageert. Om TBT te verbeteren, kunnen webontwikkelaars de JavaScript-taken die blokkerend gedrag veroorzaken, opdelen in kleinere taken, de verwerkingstijd van JavaScript verminderen en het aantal verzoeken aan de server verminderen.
 
-## Hoe kan ik SI verbeteren?
+## Hoe kan ik TBT verbeteren?
+* Gebruik zo min mogelijk JavaScript.
+* Gebruik zo min mogelijk externe scripts.
+* Verwijder niet gebruikte Google Fonts.
 
 
 ### Analyse Webflow:
